@@ -56,12 +56,6 @@ The project uses Maven as the build automation tool. Maven manages dependencies 
 git clone https://github.com/ksbyte/changeinState
 ---
 
-### Navigate to Project Folder
-
-cd your-repository-name
-
----
-
 ### Run Using Maven
 
 mvn clean install
